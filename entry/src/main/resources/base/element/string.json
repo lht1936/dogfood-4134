@@ -1,0 +1,112 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "时间记录应用主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "时间记录应用入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "时间记录"
+    },
+    {
+      "name": "app_name",
+      "value": "时间记录"
+    },
+    {
+      "name": "home",
+      "value": "首页"
+    },
+    {
+      "name": "statistics",
+      "value": "统计"
+    },
+    {
+      "name": "history",
+      "value": "历史"
+    },
+    {
+      "name": "add_record",
+      "value": "添加记录"
+    },
+    {
+      "name": "start_timer",
+      "value": "开始计时"
+    },
+    {
+      "name": "stop_timer",
+      "value": "结束计时"
+    },
+    {
+      "name": "project",
+      "value": "项目"
+    },
+    {
+      "name": "task_type",
+      "value": "任务类型"
+    },
+    {
+      "name": "task_name",
+      "value": "任务名称"
+    },
+    {
+      "name": "start_time",
+      "value": "开始时间"
+    },
+    {
+      "name": "end_time",
+      "value": "结束时间"
+    },
+    {
+      "name": "duration",
+      "value": "时长"
+    },
+    {
+      "name": "work_distribution",
+      "value": "工作分布"
+    },
+    {
+      "name": "deep_work_duration",
+      "value": "深度工作时长"
+    },
+    {
+      "name": "fragmented_time_analysis",
+      "value": "碎片化时间分析"
+    },
+    {
+      "name": "filter_by_project",
+      "value": "按项目筛选"
+    },
+    {
+      "name": "filter_by_task_type",
+      "value": "按任务类型筛选"
+    },
+    {
+      "name": "filter_by_date",
+      "value": "按日期筛选"
+    },
+    {
+      "name": "all",
+      "value": "全部"
+    },
+    {
+      "name": "today",
+      "value": "今天"
+    },
+    {
+      "name": "this_week",
+      "value": "本周"
+    },
+    {
+      "name": "this_month",
+      "value": "本月"
+    },
+    {
+      "name": "custom",
+      "value": "自定义"
+    }
+  ]
+}

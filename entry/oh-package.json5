@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "时间记录应用主模块",
+  "main": "",
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}

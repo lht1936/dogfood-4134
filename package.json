@@ -1,0 +1,10 @@
+{
+  "name": "TimeTracker",
+  "version": "1.0.0",
+  "description": "时间记录和工作复盘应用",
+  "main": "",
+  "author": "",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {}
+}
