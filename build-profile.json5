@@ -8,7 +8,19 @@
     "compileSdkVersion": 10,
     "compileSdkType": "HarmonyOS",
     "buildOption": {
-    }
+      "strictMode": {
+        "caseSensitiveCheck": false,
+        "useNormalizedOHMUrl": true
+      }
+    },
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
   },
   "modules": [
     {
@@ -27,9 +39,11 @@
   "products": [
     {
       "name": "default",
+      "signingConfig": "default",
+      "compatibleSdkVersion": 10,
+      "runtimeOS": "HarmonyOS",
       "buildOption": {
-      },
-      "signingConfig": "default"
+      }
     }
   ]
 }

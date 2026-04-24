@@ -1,0 +1,3 @@
+// 配置文件
+rootProject.name = 'TimeTracker'
+include ':entry'
