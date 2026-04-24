@@ -6,7 +6,9 @@
     "targetSdkVersion": 10,
     "targetSdkType": "HarmonyOS",
     "compileSdkVersion": 10,
-    "compileSdkType": "HarmonyOS"
+    "compileSdkType": "HarmonyOS",
+    "buildOption": {
+    }
   },
   "modules": [
     {
@@ -24,7 +26,10 @@
   ],
   "products": [
     {
-      "name": "default"
+      "name": "default",
+      "buildOption": {
+      },
+      "signingConfig": "default"
     }
   ]
 }
