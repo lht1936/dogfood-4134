@@ -1,0 +1,30 @@
+{
+  "app": {
+    "signingConfigs": [],
+    "compilerSdkVersion": 10,
+    "compilerSdkType": "HarmonyOS",
+    "targetSdkVersion": 10,
+    "targetSdkType": "HarmonyOS",
+    "compileSdkVersion": 10,
+    "compileSdkType": "HarmonyOS"
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "default"
+    }
+  ]
+}
