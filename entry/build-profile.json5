@@ -1,7 +1,5 @@
 {
   "apiType": "stageMode",
-  "buildOption": {
-  },
   "targets": [
     {
       "name": "default",
@@ -9,5 +7,7 @@
         "default"
       ]
     }
-  ]
+  ],
+  "buildOption": {
+  }
 }
